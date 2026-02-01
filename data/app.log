@@ -1,0 +1,446 @@
+2026-01-21 18:09:33 INFO connect ok conn_id=1
+2026-01-21 18:09:33 INFO send packet req_id=1 size=101B
+2026-01-21 18:09:33 DEBUG waiting response req_id=1
+2026-01-21 18:09:33 WARN timeout waiting response req_id=1 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=1 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=2
+2026-01-21 18:09:33 INFO send packet req_id=2 size=114B
+2026-01-21 18:09:33 DEBUG waiting response req_id=2
+2026-01-21 18:09:33 INFO recv packet req_id=2 size=48B
+2026-01-21 18:09:33 INFO request success req_id=2 rtt=27ms
+2026-01-21 18:09:33 INFO send packet req_id=3 size=114B
+2026-01-21 18:09:33 DEBUG waiting response req_id=3
+2026-01-21 18:09:33 WARN timeout waiting response req_id=3 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=3 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=3
+2026-01-21 18:09:33 INFO send packet req_id=4 size=114B
+2026-01-21 18:09:33 DEBUG waiting response req_id=4
+2026-01-21 18:09:33 INFO recv packet req_id=4 size=31B
+2026-01-21 18:09:33 INFO request success req_id=4 rtt=64ms
+2026-01-21 18:09:33 INFO send packet req_id=5 size=24B
+2026-01-21 18:09:33 DEBUG waiting response req_id=5
+2026-01-21 18:09:33 WARN timeout waiting response req_id=5 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=5 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=4
+2026-01-21 18:09:33 INFO send packet req_id=6 size=47B
+2026-01-21 18:09:33 DEBUG waiting response req_id=6
+2026-01-21 18:09:33 INFO recv packet req_id=6 size=97B
+2026-01-21 18:09:33 ERROR bad checksum req_id=6 action=drop
+2026-01-21 18:09:33 INFO send packet req_id=7 size=23B
+2026-01-21 18:09:33 DEBUG waiting response req_id=7
+2026-01-21 18:09:33 INFO recv packet req_id=7 size=111B
+2026-01-21 18:09:33 INFO request success req_id=7 rtt=79ms
+2026-01-21 18:09:33 INFO send packet req_id=8 size=73B
+2026-01-21 18:09:33 DEBUG waiting response req_id=8
+2026-01-21 18:09:33 INFO recv packet req_id=8 size=95B
+2026-01-21 18:09:33 ERROR bad checksum req_id=8 action=drop
+2026-01-21 18:09:33 INFO send packet req_id=9 size=55B
+2026-01-21 18:09:33 DEBUG waiting response req_id=9
+2026-01-21 18:09:33 INFO recv packet req_id=9 size=20B
+2026-01-21 18:09:33 INFO request success req_id=9 rtt=30ms
+2026-01-21 18:09:33 INFO send packet req_id=10 size=109B
+2026-01-21 18:09:33 DEBUG waiting response req_id=10
+2026-01-21 18:09:33 INFO recv packet req_id=10 size=55B
+2026-01-21 18:09:33 INFO request success req_id=10 rtt=29ms
+2026-01-21 18:09:33 INFO send packet req_id=11 size=47B
+2026-01-21 18:09:33 DEBUG waiting response req_id=11
+2026-01-21 18:09:33 INFO recv packet req_id=11 size=63B
+2026-01-21 18:09:33 INFO request success req_id=11 rtt=23ms
+2026-01-21 18:09:33 INFO send packet req_id=12 size=31B
+2026-01-21 18:09:33 DEBUG waiting response req_id=12
+2026-01-21 18:09:33 INFO recv packet req_id=12 size=65B
+2026-01-21 18:09:33 INFO request success req_id=12 rtt=54ms
+2026-01-21 18:09:33 INFO send packet req_id=13 size=97B
+2026-01-21 18:09:33 DEBUG waiting response req_id=13
+2026-01-21 18:09:33 INFO recv packet req_id=13 size=25B
+2026-01-21 18:09:33 INFO request success req_id=13 rtt=68ms
+2026-01-21 18:09:33 INFO send packet req_id=14 size=88B
+2026-01-21 18:09:33 DEBUG waiting response req_id=14
+2026-01-21 18:09:33 WARN timeout waiting response req_id=14 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=14 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=5
+2026-01-21 18:09:33 INFO send packet req_id=15 size=68B
+2026-01-21 18:09:33 DEBUG waiting response req_id=15
+2026-01-21 18:09:33 WARN timeout waiting response req_id=15 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=15 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=6
+2026-01-21 18:09:33 INFO send packet req_id=16 size=57B
+2026-01-21 18:09:33 DEBUG waiting response req_id=16
+2026-01-21 18:09:33 INFO recv packet req_id=16 size=99B
+2026-01-21 18:09:33 INFO request success req_id=16 rtt=56ms
+2026-01-21 18:09:33 INFO send packet req_id=17 size=93B
+2026-01-21 18:09:33 DEBUG waiting response req_id=17
+2026-01-21 18:09:33 INFO recv packet req_id=17 size=28B
+2026-01-21 18:09:33 ERROR bad checksum req_id=17 action=drop
+2026-01-21 18:09:33 INFO send packet req_id=18 size=25B
+2026-01-21 18:09:33 DEBUG waiting response req_id=18
+2026-01-21 18:09:33 INFO recv packet req_id=18 size=118B
+2026-01-21 18:09:33 INFO request success req_id=18 rtt=47ms
+2026-01-21 18:09:33 INFO send packet req_id=19 size=30B
+2026-01-21 18:09:33 DEBUG waiting response req_id=19
+2026-01-21 18:09:33 INFO recv packet req_id=19 size=32B
+2026-01-21 18:09:33 INFO request success req_id=19 rtt=58ms
+2026-01-21 18:09:33 INFO send packet req_id=20 size=55B
+2026-01-21 18:09:33 DEBUG waiting response req_id=20
+2026-01-21 18:09:33 INFO recv packet req_id=20 size=66B
+2026-01-21 18:09:33 INFO request success req_id=20 rtt=30ms
+2026-01-21 18:09:33 INFO send packet req_id=21 size=67B
+2026-01-21 18:09:33 DEBUG waiting response req_id=21
+2026-01-21 18:09:33 INFO recv packet req_id=21 size=105B
+2026-01-21 18:09:33 INFO request success req_id=21 rtt=44ms
+2026-01-21 18:09:33 INFO send packet req_id=22 size=109B
+2026-01-21 18:09:33 DEBUG waiting response req_id=22
+2026-01-21 18:09:33 INFO recv packet req_id=22 size=102B
+2026-01-21 18:09:33 INFO request success req_id=22 rtt=19ms
+2026-01-21 18:09:33 INFO send packet req_id=23 size=97B
+2026-01-21 18:09:33 DEBUG waiting response req_id=23
+2026-01-21 18:09:33 INFO recv packet req_id=23 size=88B
+2026-01-21 18:09:33 INFO request success req_id=23 rtt=41ms
+2026-01-21 18:09:33 INFO send packet req_id=24 size=40B
+2026-01-21 18:09:33 DEBUG waiting response req_id=24
+2026-01-21 18:09:33 INFO recv packet req_id=24 size=54B
+2026-01-21 18:09:33 INFO request success req_id=24 rtt=38ms
+2026-01-21 18:09:33 INFO send packet req_id=25 size=107B
+2026-01-21 18:09:33 DEBUG waiting response req_id=25
+2026-01-21 18:09:33 INFO recv packet req_id=25 size=118B
+2026-01-21 18:09:33 INFO request success req_id=25 rtt=17ms
+2026-01-21 18:09:33 INFO send packet req_id=26 size=49B
+2026-01-21 18:09:33 DEBUG waiting response req_id=26
+2026-01-21 18:09:33 INFO recv packet req_id=26 size=60B
+2026-01-21 18:09:33 INFO request success req_id=26 rtt=61ms
+2026-01-21 18:09:33 INFO send packet req_id=27 size=54B
+2026-01-21 18:09:33 DEBUG waiting response req_id=27
+2026-01-21 18:09:33 WARN timeout waiting response req_id=27 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=27 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=7
+2026-01-21 18:09:33 INFO send packet req_id=28 size=92B
+2026-01-21 18:09:33 DEBUG waiting response req_id=28
+2026-01-21 18:09:33 INFO recv packet req_id=28 size=60B
+2026-01-21 18:09:33 INFO request success req_id=28 rtt=37ms
+2026-01-21 18:09:33 INFO send packet req_id=29 size=103B
+2026-01-21 18:09:33 DEBUG waiting response req_id=29
+2026-01-21 18:09:33 INFO recv packet req_id=29 size=102B
+2026-01-21 18:09:33 INFO request success req_id=29 rtt=68ms
+2026-01-21 18:09:33 INFO send packet req_id=30 size=38B
+2026-01-21 18:09:33 DEBUG waiting response req_id=30
+2026-01-21 18:09:33 INFO recv packet req_id=30 size=51B
+2026-01-21 18:09:33 INFO request success req_id=30 rtt=78ms
+2026-01-21 18:09:33 INFO send packet req_id=31 size=53B
+2026-01-21 18:09:33 DEBUG waiting response req_id=31
+2026-01-21 18:09:33 INFO recv packet req_id=31 size=74B
+2026-01-21 18:09:33 INFO request success req_id=31 rtt=61ms
+2026-01-21 18:09:33 INFO send packet req_id=32 size=66B
+2026-01-21 18:09:33 DEBUG waiting response req_id=32
+2026-01-21 18:09:33 INFO recv packet req_id=32 size=37B
+2026-01-21 18:09:33 ERROR bad checksum req_id=32 action=drop
+2026-01-21 18:09:33 INFO send packet req_id=33 size=85B
+2026-01-21 18:09:33 DEBUG waiting response req_id=33
+2026-01-21 18:09:33 INFO recv packet req_id=33 size=116B
+2026-01-21 18:09:33 INFO request success req_id=33 rtt=16ms
+2026-01-21 18:09:33 INFO send packet req_id=34 size=34B
+2026-01-21 18:09:33 DEBUG waiting response req_id=34
+2026-01-21 18:09:33 WARN timeout waiting response req_id=34 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=34 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=8
+2026-01-21 18:09:33 INFO send packet req_id=35 size=40B
+2026-01-21 18:09:33 DEBUG waiting response req_id=35
+2026-01-21 18:09:33 INFO recv packet req_id=35 size=74B
+2026-01-21 18:09:33 INFO request success req_id=35 rtt=18ms
+2026-01-21 18:09:33 INFO send packet req_id=36 size=69B
+2026-01-21 18:09:33 DEBUG waiting response req_id=36
+2026-01-21 18:09:33 INFO recv packet req_id=36 size=79B
+2026-01-21 18:09:33 INFO request success req_id=36 rtt=77ms
+2026-01-21 18:09:33 INFO send packet req_id=37 size=52B
+2026-01-21 18:09:33 DEBUG waiting response req_id=37
+2026-01-21 18:09:33 INFO recv packet req_id=37 size=21B
+2026-01-21 18:09:33 INFO request success req_id=37 rtt=24ms
+2026-01-21 18:09:33 INFO send packet req_id=38 size=107B
+2026-01-21 18:09:33 DEBUG waiting response req_id=38
+2026-01-21 18:09:33 INFO recv packet req_id=38 size=116B
+2026-01-21 18:09:33 INFO request success req_id=38 rtt=44ms
+2026-01-21 18:09:33 INFO send packet req_id=39 size=118B
+2026-01-21 18:09:33 DEBUG waiting response req_id=39
+2026-01-21 18:09:33 INFO recv packet req_id=39 size=34B
+2026-01-21 18:09:33 INFO request success req_id=39 rtt=47ms
+2026-01-21 18:09:33 INFO send packet req_id=40 size=75B
+2026-01-21 18:09:33 DEBUG waiting response req_id=40
+2026-01-21 18:09:33 WARN timeout waiting response req_id=40 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=40 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=9
+2026-01-21 18:09:33 INFO send packet req_id=41 size=20B
+2026-01-21 18:09:33 DEBUG waiting response req_id=41
+2026-01-21 18:09:33 INFO recv packet req_id=41 size=112B
+2026-01-21 18:09:33 INFO request success req_id=41 rtt=43ms
+2026-01-21 18:09:33 INFO send packet req_id=42 size=84B
+2026-01-21 18:09:33 DEBUG waiting response req_id=42
+2026-01-21 18:09:33 INFO recv packet req_id=42 size=84B
+2026-01-21 18:09:33 INFO request success req_id=42 rtt=23ms
+2026-01-21 18:09:33 INFO send packet req_id=43 size=100B
+2026-01-21 18:09:33 DEBUG waiting response req_id=43
+2026-01-21 18:09:33 INFO recv packet req_id=43 size=101B
+2026-01-21 18:09:33 INFO request success req_id=43 rtt=74ms
+2026-01-21 18:09:33 INFO send packet req_id=44 size=97B
+2026-01-21 18:09:33 DEBUG waiting response req_id=44
+2026-01-21 18:09:33 INFO recv packet req_id=44 size=67B
+2026-01-21 18:09:33 ERROR bad checksum req_id=44 action=drop
+2026-01-21 18:09:33 INFO send packet req_id=45 size=117B
+2026-01-21 18:09:33 DEBUG waiting response req_id=45
+2026-01-21 18:09:33 WARN timeout waiting response req_id=45 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=45 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=10
+2026-01-21 18:09:33 INFO send packet req_id=46 size=119B
+2026-01-21 18:09:33 DEBUG waiting response req_id=46
+2026-01-21 18:09:33 INFO recv packet req_id=46 size=20B
+2026-01-21 18:09:33 INFO request success req_id=46 rtt=51ms
+2026-01-21 18:09:33 INFO send packet req_id=47 size=82B
+2026-01-21 18:09:33 DEBUG waiting response req_id=47
+2026-01-21 18:09:33 WARN timeout waiting response req_id=47 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=47 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=11
+2026-01-21 18:09:33 INFO send packet req_id=48 size=66B
+2026-01-21 18:09:33 DEBUG waiting response req_id=48
+2026-01-21 18:09:33 INFO recv packet req_id=48 size=59B
+2026-01-21 18:09:33 INFO request success req_id=48 rtt=40ms
+2026-01-21 18:09:33 INFO send packet req_id=49 size=27B
+2026-01-21 18:09:33 DEBUG waiting response req_id=49
+2026-01-21 18:09:33 INFO recv packet req_id=49 size=92B
+2026-01-21 18:09:33 ERROR bad checksum req_id=49 action=drop
+2026-01-21 18:09:33 INFO send packet req_id=50 size=30B
+2026-01-21 18:09:33 DEBUG waiting response req_id=50
+2026-01-21 18:09:33 WARN timeout waiting response req_id=50 after=200ms
+2026-01-21 18:09:33 ERROR request failed req_id=50 reason=timeout
+2026-01-21 18:09:33 INFO reconnect begin
+2026-01-21 18:09:33 INFO connect ok conn_id=12
+2026-01-21 18:11:14 INFO connect ok conn_id=1
+2026-01-21 18:11:14 INFO send packet req_id=1 size=101B
+2026-01-21 18:11:14 DEBUG waiting response req_id=1
+2026-01-21 18:11:14 WARN timeout waiting response req_id=1 after=200ms
+2026-01-21 18:11:14 ERROR request failed req_id=1 reason=timeout
+2026-01-21 18:11:14 INFO reconnect begin
+2026-01-21 18:11:14 INFO connect ok conn_id=2
+2026-01-21 18:11:14 INFO send packet req_id=2 size=114B
+2026-01-21 18:11:14 DEBUG waiting response req_id=2
+2026-01-21 18:11:14 INFO recv packet req_id=2 size=48B
+2026-01-21 18:11:14 INFO request success req_id=2 rtt=27ms
+2026-01-21 18:11:14 INFO send packet req_id=3 size=114B
+2026-01-21 18:11:14 DEBUG waiting response req_id=3
+2026-01-21 18:11:14 WARN timeout waiting response req_id=3 after=200ms
+2026-01-21 18:11:14 ERROR request failed req_id=3 reason=timeout
+2026-01-21 18:11:14 INFO reconnect begin
+2026-01-21 18:11:14 INFO connect ok conn_id=3
+2026-01-21 18:11:14 INFO send packet req_id=4 size=114B
+2026-01-21 18:11:14 DEBUG waiting response req_id=4
+2026-01-21 18:11:14 INFO recv packet req_id=4 size=31B
+2026-01-21 18:11:14 INFO request success req_id=4 rtt=64ms
+2026-01-21 18:11:14 INFO send packet req_id=5 size=24B
+2026-01-21 18:11:14 DEBUG waiting response req_id=5
+2026-01-21 18:11:14 WARN timeout waiting response req_id=5 after=200ms
+2026-01-21 18:11:14 ERROR request failed req_id=5 reason=timeout
+2026-01-21 18:11:14 INFO reconnect begin
+2026-01-21 18:11:14 INFO connect ok conn_id=4
+2026-01-21 18:11:14 INFO send packet req_id=6 size=47B
+2026-01-21 18:11:14 DEBUG waiting response req_id=6
+2026-01-21 18:11:14 INFO recv packet req_id=6 size=97B
+2026-01-21 18:11:14 ERROR bad checksum req_id=6 action=drop
+2026-01-21 18:11:14 INFO send packet req_id=7 size=23B
+2026-01-21 18:11:14 DEBUG waiting response req_id=7
+2026-01-21 18:11:14 INFO recv packet req_id=7 size=111B
+2026-01-21 18:11:14 INFO request success req_id=7 rtt=79ms
+2026-01-21 18:11:14 INFO send packet req_id=8 size=73B
+2026-01-21 18:11:14 DEBUG waiting response req_id=8
+2026-01-21 18:11:14 INFO recv packet req_id=8 size=95B
+2026-01-21 18:11:14 ERROR bad checksum req_id=8 action=drop
+2026-01-21 18:11:14 INFO send packet req_id=9 size=55B
+2026-01-21 18:11:14 DEBUG waiting response req_id=9
+2026-01-21 18:11:14 INFO recv packet req_id=9 size=20B
+2026-01-21 18:11:14 INFO request success req_id=9 rtt=30ms
+2026-01-21 18:11:14 INFO send packet req_id=10 size=109B
+2026-01-21 18:11:14 DEBUG waiting response req_id=10
+2026-01-21 18:11:14 INFO recv packet req_id=10 size=55B
+2026-01-21 18:11:14 INFO request success req_id=10 rtt=29ms
+2026-01-21 18:11:14 INFO send packet req_id=11 size=47B
+2026-01-21 18:11:14 DEBUG waiting response req_id=11
+2026-01-21 18:11:14 INFO recv packet req_id=11 size=63B
+2026-01-21 18:11:14 INFO request success req_id=11 rtt=23ms
+2026-01-21 18:11:14 INFO send packet req_id=12 size=31B
+2026-01-21 18:11:14 DEBUG waiting response req_id=12
+2026-01-21 18:11:14 INFO recv packet req_id=12 size=65B
+2026-01-21 18:11:14 INFO request success req_id=12 rtt=54ms
+2026-01-21 18:11:14 INFO send packet req_id=13 size=97B
+2026-01-21 18:11:14 DEBUG waiting response req_id=13
+2026-01-21 18:11:14 INFO recv packet req_id=13 size=25B
+2026-01-21 18:11:14 INFO request success req_id=13 rtt=68ms
+2026-01-21 18:11:14 INFO send packet req_id=14 size=88B
+2026-01-21 18:11:14 DEBUG waiting response req_id=14
+2026-01-21 18:11:14 WARN timeout waiting response req_id=14 after=200ms
+2026-01-21 18:11:14 ERROR request failed req_id=14 reason=timeout
+2026-01-21 18:11:14 INFO reconnect begin
+2026-01-21 18:11:14 INFO connect ok conn_id=5
+2026-01-21 18:11:14 INFO send packet req_id=15 size=68B
+2026-01-21 18:11:14 DEBUG waiting response req_id=15
+2026-01-21 18:11:14 WARN timeout waiting response req_id=15 after=200ms
+2026-01-21 18:11:14 ERROR request failed req_id=15 reason=timeout
+2026-01-21 18:11:14 INFO reconnect begin
+2026-01-21 18:11:14 INFO connect ok conn_id=6
+2026-01-21 18:11:14 INFO send packet req_id=16 size=57B
+2026-01-21 18:11:14 DEBUG waiting response req_id=16
+2026-01-21 18:11:14 INFO recv packet req_id=16 size=99B
+2026-01-21 18:11:14 INFO request success req_id=16 rtt=56ms
+2026-01-21 18:11:14 INFO send packet req_id=17 size=93B
+2026-01-21 18:11:14 DEBUG waiting response req_id=17
+2026-01-21 18:11:14 INFO recv packet req_id=17 size=28B
+2026-01-21 18:11:14 ERROR bad checksum req_id=17 action=drop
+2026-01-21 18:11:14 INFO send packet req_id=18 size=25B
+2026-01-21 18:11:14 DEBUG waiting response req_id=18
+2026-01-21 18:11:14 INFO recv packet req_id=18 size=118B
+2026-01-21 18:11:14 INFO request success req_id=18 rtt=47ms
+2026-01-21 18:11:14 INFO send packet req_id=19 size=30B
+2026-01-21 18:11:14 DEBUG waiting response req_id=19
+2026-01-21 18:11:14 INFO recv packet req_id=19 size=32B
+2026-01-21 18:11:14 INFO request success req_id=19 rtt=58ms
+2026-01-21 18:11:14 INFO send packet req_id=20 size=55B
+2026-01-21 18:11:14 DEBUG waiting response req_id=20
+2026-01-21 18:11:14 INFO recv packet req_id=20 size=66B
+2026-01-21 18:11:14 INFO request success req_id=20 rtt=30ms
+2026-01-21 18:11:14 INFO send packet req_id=21 size=67B
+2026-01-21 18:11:14 DEBUG waiting response req_id=21
+2026-01-21 18:11:14 INFO recv packet req_id=21 size=105B
+2026-01-21 18:11:14 INFO request success req_id=21 rtt=44ms
+2026-01-21 18:11:14 INFO send packet req_id=22 size=109B
+2026-01-21 18:11:14 DEBUG waiting response req_id=22
+2026-01-21 18:11:14 INFO recv packet req_id=22 size=102B
+2026-01-21 18:11:14 INFO request success req_id=22 rtt=19ms
+2026-01-21 18:11:14 INFO send packet req_id=23 size=97B
+2026-01-21 18:11:14 DEBUG waiting response req_id=23
+2026-01-21 18:11:14 INFO recv packet req_id=23 size=88B
+2026-01-21 18:11:14 INFO request success req_id=23 rtt=41ms
+2026-01-21 18:11:14 INFO send packet req_id=24 size=40B
+2026-01-21 18:11:14 DEBUG waiting response req_id=24
+2026-01-21 18:11:14 INFO recv packet req_id=24 size=54B
+2026-01-21 18:11:14 INFO request success req_id=24 rtt=38ms
+2026-01-21 18:11:14 INFO send packet req_id=25 size=107B
+2026-01-21 18:11:14 DEBUG waiting response req_id=25
+2026-01-21 18:11:14 INFO recv packet req_id=25 size=118B
+2026-01-21 18:11:14 INFO request success req_id=25 rtt=17ms
+2026-01-21 18:11:15 INFO send packet req_id=26 size=49B
+2026-01-21 18:11:15 DEBUG waiting response req_id=26
+2026-01-21 18:11:15 INFO recv packet req_id=26 size=60B
+2026-01-21 18:11:15 INFO request success req_id=26 rtt=61ms
+2026-01-21 18:11:15 INFO send packet req_id=27 size=54B
+2026-01-21 18:11:15 DEBUG waiting response req_id=27
+2026-01-21 18:11:15 WARN timeout waiting response req_id=27 after=200ms
+2026-01-21 18:11:15 ERROR request failed req_id=27 reason=timeout
+2026-01-21 18:11:15 INFO reconnect begin
+2026-01-21 18:11:15 INFO connect ok conn_id=7
+2026-01-21 18:11:15 INFO send packet req_id=28 size=92B
+2026-01-21 18:11:15 DEBUG waiting response req_id=28
+2026-01-21 18:11:15 INFO recv packet req_id=28 size=60B
+2026-01-21 18:11:15 INFO request success req_id=28 rtt=37ms
+2026-01-21 18:11:15 INFO send packet req_id=29 size=103B
+2026-01-21 18:11:15 DEBUG waiting response req_id=29
+2026-01-21 18:11:15 INFO recv packet req_id=29 size=102B
+2026-01-21 18:11:15 INFO request success req_id=29 rtt=68ms
+2026-01-21 18:11:15 INFO send packet req_id=30 size=38B
+2026-01-21 18:11:15 DEBUG waiting response req_id=30
+2026-01-21 18:11:15 INFO recv packet req_id=30 size=51B
+2026-01-21 18:11:15 INFO request success req_id=30 rtt=78ms
+2026-01-21 18:11:15 INFO send packet req_id=31 size=53B
+2026-01-21 18:11:15 DEBUG waiting response req_id=31
+2026-01-21 18:11:15 INFO recv packet req_id=31 size=74B
+2026-01-21 18:11:15 INFO request success req_id=31 rtt=61ms
+2026-01-21 18:11:15 INFO send packet req_id=32 size=66B
+2026-01-21 18:11:15 DEBUG waiting response req_id=32
+2026-01-21 18:11:15 INFO recv packet req_id=32 size=37B
+2026-01-21 18:11:15 ERROR bad checksum req_id=32 action=drop
+2026-01-21 18:11:15 INFO send packet req_id=33 size=85B
+2026-01-21 18:11:15 DEBUG waiting response req_id=33
+2026-01-21 18:11:15 INFO recv packet req_id=33 size=116B
+2026-01-21 18:11:15 INFO request success req_id=33 rtt=16ms
+2026-01-21 18:11:15 INFO send packet req_id=34 size=34B
+2026-01-21 18:11:15 DEBUG waiting response req_id=34
+2026-01-21 18:11:15 WARN timeout waiting response req_id=34 after=200ms
+2026-01-21 18:11:15 ERROR request failed req_id=34 reason=timeout
+2026-01-21 18:11:15 INFO reconnect begin
+2026-01-21 18:11:15 INFO connect ok conn_id=8
+2026-01-21 18:11:15 INFO send packet req_id=35 size=40B
+2026-01-21 18:11:15 DEBUG waiting response req_id=35
+2026-01-21 18:11:15 INFO recv packet req_id=35 size=74B
+2026-01-21 18:11:15 INFO request success req_id=35 rtt=18ms
+2026-01-21 18:11:15 INFO send packet req_id=36 size=69B
+2026-01-21 18:11:15 DEBUG waiting response req_id=36
+2026-01-21 18:11:15 INFO recv packet req_id=36 size=79B
+2026-01-21 18:11:15 INFO request success req_id=36 rtt=77ms
+2026-01-21 18:11:15 INFO send packet req_id=37 size=52B
+2026-01-21 18:11:15 DEBUG waiting response req_id=37
+2026-01-21 18:11:15 INFO recv packet req_id=37 size=21B
+2026-01-21 18:11:15 INFO request success req_id=37 rtt=24ms
+2026-01-21 18:11:15 INFO send packet req_id=38 size=107B
+2026-01-21 18:11:15 DEBUG waiting response req_id=38
+2026-01-21 18:11:15 INFO recv packet req_id=38 size=116B
+2026-01-21 18:11:15 INFO request success req_id=38 rtt=44ms
+2026-01-21 18:11:15 INFO send packet req_id=39 size=118B
+2026-01-21 18:11:15 DEBUG waiting response req_id=39
+2026-01-21 18:11:15 INFO recv packet req_id=39 size=34B
+2026-01-21 18:11:15 INFO request success req_id=39 rtt=47ms
+2026-01-21 18:11:15 INFO send packet req_id=40 size=75B
+2026-01-21 18:11:15 DEBUG waiting response req_id=40
+2026-01-21 18:11:15 WARN timeout waiting response req_id=40 after=200ms
+2026-01-21 18:11:15 ERROR request failed req_id=40 reason=timeout
+2026-01-21 18:11:15 INFO reconnect begin
+2026-01-21 18:11:15 INFO connect ok conn_id=9
+2026-01-21 18:11:15 INFO send packet req_id=41 size=20B
+2026-01-21 18:11:15 DEBUG waiting response req_id=41
+2026-01-21 18:11:15 INFO recv packet req_id=41 size=112B
+2026-01-21 18:11:15 INFO request success req_id=41 rtt=43ms
+2026-01-21 18:11:15 INFO send packet req_id=42 size=84B
+2026-01-21 18:11:15 DEBUG waiting response req_id=42
+2026-01-21 18:11:15 INFO recv packet req_id=42 size=84B
+2026-01-21 18:11:15 INFO request success req_id=42 rtt=23ms
+2026-01-21 18:11:15 INFO send packet req_id=43 size=100B
+2026-01-21 18:11:15 DEBUG waiting response req_id=43
+2026-01-21 18:11:15 INFO recv packet req_id=43 size=101B
+2026-01-21 18:11:15 INFO request success req_id=43 rtt=74ms
+2026-01-21 18:11:15 INFO send packet req_id=44 size=97B
+2026-01-21 18:11:15 DEBUG waiting response req_id=44
+2026-01-21 18:11:15 INFO recv packet req_id=44 size=67B
+2026-01-21 18:11:15 ERROR bad checksum req_id=44 action=drop
+2026-01-21 18:11:15 INFO send packet req_id=45 size=117B
+2026-01-21 18:11:15 DEBUG waiting response req_id=45
+2026-01-21 18:11:15 WARN timeout waiting response req_id=45 after=200ms
+2026-01-21 18:11:15 ERROR request failed req_id=45 reason=timeout
+2026-01-21 18:11:15 INFO reconnect begin
+2026-01-21 18:11:15 INFO connect ok conn_id=10
+2026-01-21 18:11:15 INFO send packet req_id=46 size=119B
+2026-01-21 18:11:15 DEBUG waiting response req_id=46
+2026-01-21 18:11:15 INFO recv packet req_id=46 size=20B
+2026-01-21 18:11:15 INFO request success req_id=46 rtt=51ms
+2026-01-21 18:11:15 INFO send packet req_id=47 size=82B
+2026-01-21 18:11:15 DEBUG waiting response req_id=47
+2026-01-21 18:11:15 WARN timeout waiting response req_id=47 after=200ms
+2026-01-21 18:11:15 ERROR request failed req_id=47 reason=timeout
+2026-01-21 18:11:15 INFO reconnect begin
+2026-01-21 18:11:15 INFO connect ok conn_id=11
+2026-01-21 18:11:15 INFO send packet req_id=48 size=66B
+2026-01-21 18:11:15 DEBUG waiting response req_id=48
+2026-01-21 18:11:15 INFO recv packet req_id=48 size=59B
+2026-01-21 18:11:15 INFO request success req_id=48 rtt=40ms
+2026-01-21 18:11:15 INFO send packet req_id=49 size=27B
+2026-01-21 18:11:15 DEBUG waiting response req_id=49
+2026-01-21 18:11:15 INFO recv packet req_id=49 size=92B
+2026-01-21 18:11:15 ERROR bad checksum req_id=49 action=drop
+2026-01-21 18:11:15 INFO send packet req_id=50 size=30B
+2026-01-21 18:11:15 DEBUG waiting response req_id=50
+2026-01-21 18:11:15 WARN timeout waiting response req_id=50 after=200ms
+2026-01-21 18:11:15 ERROR request failed req_id=50 reason=timeout
+2026-01-21 18:11:15 INFO reconnect begin
+2026-01-21 18:11:15 INFO connect ok conn_id=12
